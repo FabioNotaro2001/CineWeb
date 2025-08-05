@@ -1,71 +1,68 @@
-# CineWeb
+#CineWeb
 
-CineWeb è un'applicazione moderna e intuitiva per gli amanti del cinema, sviluppata con Vue 3 e Node.js. Grazie alla sua interfaccia user-friendly e alle funzionalità avanzate, CineWeb ti consente di esplorare film, leggere recensioni e lasciare il tuo contributo con feedback personali.
+CineWeb is a modern and intuitive application for film lovers, developed with Vue 3 and Node.js. With its user-friendly interface and advanced features, CineWeb lets you explore films, read reviews, and leave your own personal feedback.
 
-🔗 **Testalo ora**: [abedo.ddns.info](http://abedo.ddns.info)
+🔗 **Test it now**: [abedo.ddns.info](http://abedo.ddns.info)
 
----
+## 📌 Key Features
 
-## 📌 Funzionalità principali
+- **Explore Movies** -> a vast collection of movies with details and trailers
+- **User Reviews** -> write and read reviews of movies you love or hate
+- **Responsive Design** -> enjoy the CineWeb experience on desktop, tablet, and smartphone.
 
-- **Esplora film**: Una vasta collezione di film con dettagli e trailer.
-- **Recensioni degli utenti**: Scrivi e leggi recensioni su film che ami o odi.
-- **Design responsive**: Goditi l'esperienza CineWeb su desktop, tablet e smartphone.
 
----
+## ⚙️ Project Setup
 
-## ⚙️ Setup del progetto
-
-### 1️⃣ Installazione delle dipendenze
+### 1️⃣ Installing Dependencies
 
 #### Frontend
 
-Nella cartella `frontend`, esegui:
+In the `frontend` folder, run:
 
 ```bash
 npm install
 
 Backend
 
-Nella cartella backend, esegui:
+In the backend folder, run:
 npm install
 
-2️⃣ Avvio del progetto
-Avvia il Frontend
+2️⃣ Starting the Project
+Start the Frontend
 
-Nella cartella frontend, esegui:
+In the frontend folder, run:
 npm run dev -- --host
 
-Avvia il Backend
+Launch the Backend
 
-Nella cartella backend, esegui:
+In the backend folder, run:
 node index.js
 
-🧪 Tecnologie utilizzate
+🧪 Technologies Used
 
-    Frontend: Vue 3, Vite, Tailwind CSS
+Frontend: Vue 3, Vite, Tailwind CSS
 
-    Backend: Node.js, Express
+Backend: Node.js, Express
 
-    Database: MongoDB
+Database: MongoDB
 
-    Deploy: Server ospitato su abedo.ddns.info
+Deployment: Server hosted on abedo.ddns.info
 
-🧩 Risorse utili
+🧩 Helpful Resources
 
-    Mockup e Design: Tutti i mockup sono disponibili nella cartella design.
+Mockups and Design: All mockups are available in the design folder.
 
-    Relazione tecnica: La documentazione del progetto è nella cartella doc.
-📄 Licenza
+Technical Report: The project documentation is in the doc folder.
+📄 License
 
-Distribuito sotto la licenza MIT. Vedi il file LICENSE per ulteriori dettagli.
-📬 Contatti
+Distributed under the MIT License. See the LICENSE file for further details.
+📬 Contact Information
 
-    Fabio Notaro: GitHub
+Fabio Notaro: GitHub
 
-    Andrea Bedei: GitHub
+Andrea Bedei: GitHub
 
-    Giacomo Bertuccioli: GitHub
-📌 Note
+Giacomo Bertuccioli: GitHub
+📌 Notes
 
-Questo progetto è stato sviluppato come parte del corso di "Web Applications and Services" dell'Università di Bologna.
+This project was developed as part of the "Web Applications and Services" course at the University of Bologna.
